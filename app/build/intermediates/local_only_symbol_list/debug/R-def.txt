@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+id inputLine
+id inputRow
+id killBtn
+id logView
+id rootLayout
+id scrollView
+id titleView
+layout activity_main
